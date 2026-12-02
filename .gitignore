@@ -1,0 +1,19 @@
+## .NET / build outputs
+bin/
+obj/
+out/
+
+## Azure Functions
+local.settings.json
+
+## IDE / OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+## NuGet
+*.nupkg

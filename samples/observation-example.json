@@ -1,0 +1,1 @@
+{"code":{"coding":[{"code":"8480-6","display":"Systolic blood pressure","system":"http://loinc.org"}],"text":"Systolic blood pressure"},"effectiveDateTime":"2026-12-01T09:30:00Z","resourceType":"Observation","status":"final","subject":{"reference":"Patient/REPLACE_WITH_PATIENT_ID"},"valueQuantity":{"code":"mm[Hg]","system":"http://unitsofmeasure.org","unit":"mmHg","value":120}}

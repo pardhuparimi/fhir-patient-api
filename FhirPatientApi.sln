@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{88B79EFF-5E70-4280-9C94-5E46D86B2451}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FhirPatientApi", "src\FhirPatientApi\FhirPatientApi.csproj", "{E74A572C-50D7-4123-8481-121C88BBA3C2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{E5C4B796-27E0-403A-B8D4-44088750789F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FhirPatientApi.Tests", "tests\FhirPatientApi.Tests\FhirPatientApi.Tests.csproj", "{3CFF4E69-D3B4-478E-9628-CC84B4C118B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E74A572C-50D7-4123-8481-121C88BBA3C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E74A572C-50D7-4123-8481-121C88BBA3C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E74A572C-50D7-4123-8481-121C88BBA3C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E74A572C-50D7-4123-8481-121C88BBA3C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3CFF4E69-D3B4-478E-9628-CC84B4C118B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CFF4E69-D3B4-478E-9628-CC84B4C118B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CFF4E69-D3B4-478E-9628-CC84B4C118B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CFF4E69-D3B4-478E-9628-CC84B4C118B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E74A572C-50D7-4123-8481-121C88BBA3C2} = {88B79EFF-5E70-4280-9C94-5E46D86B2451}
+		{3CFF4E69-D3B4-478E-9628-CC84B4C118B1} = {E5C4B796-27E0-403A-B8D4-44088750789F}
+	EndGlobalSection
+EndGlobal

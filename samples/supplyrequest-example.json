@@ -1,0 +1,1 @@
+{"authoredOn":"2026-12-01","itemCodeableConcept":{"coding":[{"code":"dialysate","display":"Peritoneal dialysate solution","system":"http://example.org/fhir/supply-item"}],"text":"Peritoneal dialysate solution"},"quantity":{"unit":"bags","value":30},"resourceType":"SupplyRequest","status":"active"}

@@ -1,0 +1,1 @@
+{"address":[{"city":"Dallas","line":["123 Main Street"],"postalCode":"75204","state":"TX","use":"home"}],"birthDate":"1985-04-12","gender":"female","identifier":[{"system":"http://hospital.example.org/mrn","value":"MRN-1001"}],"name":[{"family":"Doe","given":["Jane"],"use":"official"}],"resourceType":"Patient","telecom":[{"system":"phone","use":"home","value":"555-010-1234"}]}
